@@ -1,0 +1,140 @@
+/* =========================================
+ * POLÍTICA DE PRIVACIDADE - STYLESHEET
+ * (politica-privacidade.css)
+ * =========================================
+ */
+
+:root {
+  --pitstop-blue: #2e5a99;
+  --pitstop-red: #e63946;
+  --text-dark: #222;
+  --text-medium: #555;
+  --text-light: #777;
+  --bg-white: #fff;
+  --bg-light-gray: #f7f7f7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text-dark);
+  background: var(--bg-white);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* -----------------------------------------
+ * HEADER
+ * ---------------------------------------*/
+.pp-header {
+  background: linear-gradient(
+      rgba(46, 90, 153, 0.85) 0%,
+      rgba(101, 86, 131, 0.85) 90%
+    ),
+    url("imgs/bg-sobre.svg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.pp-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.pp-header p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* -----------------------------------------
+ * MAIN CONTENT
+ * ---------------------------------------*/
+.pp-main {
+  padding: 4rem 0;
+}
+
+.pp-main article,
+.pp-main section {
+  margin-bottom: 3rem;
+}
+
+.pp-main h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--pitstop-blue);
+}
+
+.pp-main p {
+  margin-bottom: 1rem;
+  color: var(--text-medium);
+  font-size: 1.05rem;
+}
+
+.pp-main ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.pp-main ul li {
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+  line-height: 1.4;
+}
+
+.pp-main a {
+  color: var(--pitstop-red);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.pp-main a:hover {
+  text-decoration: none;
+}
+
+/* -----------------------------------------
+ * BOXES (OPTIONAL)
+ * ---------------------------------------*/
+article,
+.pp-consent {
+  background: var(--bg-light-gray);
+  border-radius: 8px;
+  padding: 2rem;
+  border-left: 5px solid var(--pitstop-blue);
+}
+
+.pp-consent {
+  border-left-color: var(--pitstop-red);
+}
+
+/* -----------------------------------------
+ * RESPONSIVE
+ * ---------------------------------------*/
+@media (max-width: 768px) {
+  .pp-header h1 {
+    font-size: 2rem;
+  }
+
+  .pp-header p {
+    font-size: 1rem;
+  }
+
+  .pp-main h2 {
+    font-size: 1.5rem;
+  }
+}
